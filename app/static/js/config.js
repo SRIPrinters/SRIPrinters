@@ -9,7 +9,7 @@ window.SITE_CONFIG = {
     accentDot: ".",
     eyebrow: "YOUR EVERYDAY CONVENIENCE HUB",
     tagline: window.PUBLIC_CONTACT_CONFIG.shopTagline ?? "",
-    copyrightYear: String(new Date().getFullYear()),
+    copyrightYear: "2013",
     copyrightNote:
       window.PUBLIC_CONTACT_CONFIG.footerText || "Made for the neighborhood.",
   },
