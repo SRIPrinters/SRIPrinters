@@ -1,3 +1,0 @@
-{
-  "rewrites": [{ "source": "/.env", "destination": "/api/env" }]
-}
