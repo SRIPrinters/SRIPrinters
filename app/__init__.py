@@ -1,6 +1,6 @@
 import os
 
-from flask import Flask, redirect, request, session, url_for
+from flask import Flask, redirect, request, session, url_for, send_from_directory 
 from werkzeug.middleware.proxy_fix import ProxyFix
 
 from config import Config
@@ -77,7 +77,12 @@ def create_app(config=None):
 
     register_routes(app)
     register_error_handlers(app)
-
+    @app.route("/googlefd97e91861f9748d.html")
+    def google_site_verification():
+        return send_from_directory(
+            os.path.dirname(app.root_path),
+            "googlefd97e91861f9748d.html"
+        )
     @app.context_processor
     def inject_website_config():
         from app.services.settings import get_website_setting
